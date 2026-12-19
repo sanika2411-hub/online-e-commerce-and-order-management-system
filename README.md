@@ -9,6 +9,7 @@ The online E-Commerce and order management System is a web base application wher
 4. supplier
 5. owner
 ## User Stories
+| ID | User Story |
 |--|--|
 | US-1 | As a customer, i want to search and filter products. so that I can easily find products I need. |
 | US-02 | As a Customer, I want to add remove items from my shopping cart, so that i can manage my order before checkout.|
