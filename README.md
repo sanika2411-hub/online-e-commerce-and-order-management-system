@@ -9,6 +9,7 @@ The online E-Commerce and order management System is a web base application wher
 4. supplier
 5. owner
 ## User Stories
+|--|--|
 | US-1 | As a customer, i want to search and filter products. so that I can easily find products I need. |
 | US-02 | As a Customer, I want to add remove items from my shopping cart, so that i can manage my order before checkout.|
 | US-03 | As a customer, I want to make secure online payments, so that I can complete my purchase safely. |
@@ -58,7 +59,7 @@ The online E-Commerce and order management System is a web base application wher
 **Given:**A customer has received a product within the last 7 days.
 **When:**The Customer submits a valid return request.
 **Then:**The system registers the return request and displays its status.
-
+|--|--|
 ## Definition of Ready(DoR)
 
 -Description is clear.
